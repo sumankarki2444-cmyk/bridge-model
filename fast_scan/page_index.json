@@ -1,0 +1,2722 @@
+[
+    {
+        "page": 1,
+        "word_count": 96,
+        "text_length": 697
+    },
+    {
+        "page": 2,
+        "word_count": 235,
+        "text_length": 1280
+    },
+    {
+        "page": 3,
+        "word_count": 77,
+        "text_length": 1281
+    },
+    {
+        "page": 4,
+        "word_count": 153,
+        "text_length": 937
+    },
+    {
+        "page": 5,
+        "word_count": 0,
+        "text_length": 46
+    },
+    {
+        "page": 6,
+        "word_count": 38,
+        "text_length": 227
+    },
+    {
+        "page": 7,
+        "word_count": 0,
+        "text_length": 46
+    },
+    {
+        "page": 8,
+        "word_count": 15,
+        "text_length": 124
+    },
+    {
+        "page": 9,
+        "word_count": 145,
+        "text_length": 799
+    },
+    {
+        "page": 10,
+        "word_count": 94,
+        "text_length": 2308
+    },
+    {
+        "page": 11,
+        "word_count": 120,
+        "text_length": 1617
+    },
+    {
+        "page": 12,
+        "word_count": 82,
+        "text_length": 1034
+    },
+    {
+        "page": 13,
+        "word_count": 347,
+        "text_length": 2353
+    },
+    {
+        "page": 14,
+        "word_count": 125,
+        "text_length": 922
+    },
+    {
+        "page": 15,
+        "word_count": 219,
+        "text_length": 1546
+    },
+    {
+        "page": 16,
+        "word_count": 182,
+        "text_length": 1852
+    },
+    {
+        "page": 17,
+        "word_count": 230,
+        "text_length": 2116
+    },
+    {
+        "page": 18,
+        "word_count": 216,
+        "text_length": 2087
+    },
+    {
+        "page": 19,
+        "word_count": 411,
+        "text_length": 2954
+    },
+    {
+        "page": 20,
+        "word_count": 161,
+        "text_length": 1046
+    },
+    {
+        "page": 21,
+        "word_count": 274,
+        "text_length": 1843
+    },
+    {
+        "page": 22,
+        "word_count": 271,
+        "text_length": 3220
+    },
+    {
+        "page": 23,
+        "word_count": 425,
+        "text_length": 2850
+    },
+    {
+        "page": 24,
+        "word_count": 123,
+        "text_length": 1853
+    },
+    {
+        "page": 25,
+        "word_count": 116,
+        "text_length": 1726
+    },
+    {
+        "page": 26,
+        "word_count": 79,
+        "text_length": 1371
+    },
+    {
+        "page": 27,
+        "word_count": 122,
+        "text_length": 867
+    },
+    {
+        "page": 28,
+        "word_count": 269,
+        "text_length": 3306
+    },
+    {
+        "page": 29,
+        "word_count": 96,
+        "text_length": 2138
+    },
+    {
+        "page": 30,
+        "word_count": 279,
+        "text_length": 1755
+    },
+    {
+        "page": 31,
+        "word_count": 81,
+        "text_length": 1781
+    },
+    {
+        "page": 32,
+        "word_count": 266,
+        "text_length": 1836
+    },
+    {
+        "page": 33,
+        "word_count": 696,
+        "text_length": 5519
+    },
+    {
+        "page": 34,
+        "word_count": 217,
+        "text_length": 2151
+    },
+    {
+        "page": 35,
+        "word_count": 176,
+        "text_length": 1698
+    },
+    {
+        "page": 36,
+        "word_count": 167,
+        "text_length": 1685
+    },
+    {
+        "page": 37,
+        "word_count": 272,
+        "text_length": 1857
+    },
+    {
+        "page": 38,
+        "word_count": 397,
+        "text_length": 2512
+    },
+    {
+        "page": 39,
+        "word_count": 376,
+        "text_length": 2115
+    },
+    {
+        "page": 40,
+        "word_count": 259,
+        "text_length": 1716
+    },
+    {
+        "page": 41,
+        "word_count": 121,
+        "text_length": 1175
+    },
+    {
+        "page": 42,
+        "word_count": 540,
+        "text_length": 3209
+    },
+    {
+        "page": 43,
+        "word_count": 436,
+        "text_length": 3552
+    },
+    {
+        "page": 44,
+        "word_count": 164,
+        "text_length": 1998
+    },
+    {
+        "page": 45,
+        "word_count": 195,
+        "text_length": 1262
+    },
+    {
+        "page": 46,
+        "word_count": 88,
+        "text_length": 1572
+    },
+    {
+        "page": 47,
+        "word_count": 334,
+        "text_length": 2264
+    },
+    {
+        "page": 48,
+        "word_count": 183,
+        "text_length": 1450
+    },
+    {
+        "page": 49,
+        "word_count": 57,
+        "text_length": 2066
+    },
+    {
+        "page": 50,
+        "word_count": 67,
+        "text_length": 2240
+    },
+    {
+        "page": 51,
+        "word_count": 73,
+        "text_length": 2158
+    },
+    {
+        "page": 52,
+        "word_count": 73,
+        "text_length": 2024
+    },
+    {
+        "page": 53,
+        "word_count": 64,
+        "text_length": 2980
+    },
+    {
+        "page": 54,
+        "word_count": 83,
+        "text_length": 2733
+    },
+    {
+        "page": 55,
+        "word_count": 214,
+        "text_length": 1060
+    },
+    {
+        "page": 56,
+        "word_count": 327,
+        "text_length": 1587
+    },
+    {
+        "page": 57,
+        "word_count": 246,
+        "text_length": 1561
+    },
+    {
+        "page": 58,
+        "word_count": 42,
+        "text_length": 197
+    },
+    {
+        "page": 59,
+        "word_count": 84,
+        "text_length": 2174
+    },
+    {
+        "page": 60,
+        "word_count": 86,
+        "text_length": 2310
+    },
+    {
+        "page": 61,
+        "word_count": 117,
+        "text_length": 2198
+    },
+    {
+        "page": 62,
+        "word_count": 45,
+        "text_length": 227
+    },
+    {
+        "page": 63,
+        "word_count": 125,
+        "text_length": 2791
+    },
+    {
+        "page": 64,
+        "word_count": 37,
+        "text_length": 1652
+    },
+    {
+        "page": 65,
+        "word_count": 68,
+        "text_length": 859
+    },
+    {
+        "page": 66,
+        "word_count": 127,
+        "text_length": 2998
+    },
+    {
+        "page": 67,
+        "word_count": 180,
+        "text_length": 1869
+    },
+    {
+        "page": 68,
+        "word_count": 155,
+        "text_length": 2430
+    },
+    {
+        "page": 69,
+        "word_count": 94,
+        "text_length": 596
+    },
+    {
+        "page": 70,
+        "word_count": 111,
+        "text_length": 708
+    },
+    {
+        "page": 71,
+        "word_count": 12,
+        "text_length": 797
+    },
+    {
+        "page": 72,
+        "word_count": 105,
+        "text_length": 661
+    },
+    {
+        "page": 73,
+        "word_count": 99,
+        "text_length": 625
+    },
+    {
+        "page": 74,
+        "word_count": 143,
+        "text_length": 956
+    },
+    {
+        "page": 75,
+        "word_count": 126,
+        "text_length": 793
+    },
+    {
+        "page": 76,
+        "word_count": 101,
+        "text_length": 621
+    },
+    {
+        "page": 77,
+        "word_count": 106,
+        "text_length": 677
+    },
+    {
+        "page": 78,
+        "word_count": 89,
+        "text_length": 2024
+    },
+    {
+        "page": 79,
+        "word_count": 116,
+        "text_length": 2527
+    },
+    {
+        "page": 80,
+        "word_count": 136,
+        "text_length": 992
+    },
+    {
+        "page": 81,
+        "word_count": 160,
+        "text_length": 1078
+    },
+    {
+        "page": 82,
+        "word_count": 121,
+        "text_length": 898
+    },
+    {
+        "page": 83,
+        "word_count": 131,
+        "text_length": 956
+    },
+    {
+        "page": 84,
+        "word_count": 129,
+        "text_length": 913
+    },
+    {
+        "page": 85,
+        "word_count": 135,
+        "text_length": 948
+    },
+    {
+        "page": 86,
+        "word_count": 61,
+        "text_length": 1018
+    },
+    {
+        "page": 87,
+        "word_count": 135,
+        "text_length": 960
+    },
+    {
+        "page": 88,
+        "word_count": 131,
+        "text_length": 980
+    },
+    {
+        "page": 89,
+        "word_count": 139,
+        "text_length": 941
+    },
+    {
+        "page": 90,
+        "word_count": 45,
+        "text_length": 1044
+    },
+    {
+        "page": 91,
+        "word_count": 143,
+        "text_length": 975
+    },
+    {
+        "page": 92,
+        "word_count": 44,
+        "text_length": 943
+    },
+    {
+        "page": 93,
+        "word_count": 156,
+        "text_length": 1074
+    },
+    {
+        "page": 94,
+        "word_count": 154,
+        "text_length": 1013
+    },
+    {
+        "page": 95,
+        "word_count": 135,
+        "text_length": 901
+    },
+    {
+        "page": 96,
+        "word_count": 109,
+        "text_length": 840
+    },
+    {
+        "page": 97,
+        "word_count": 143,
+        "text_length": 941
+    },
+    {
+        "page": 98,
+        "word_count": 46,
+        "text_length": 220
+    },
+    {
+        "page": 99,
+        "word_count": 0,
+        "text_length": 46
+    },
+    {
+        "page": 100,
+        "word_count": 0,
+        "text_length": 46
+    },
+    {
+        "page": 101,
+        "word_count": 48,
+        "text_length": 269
+    },
+    {
+        "page": 102,
+        "word_count": 28,
+        "text_length": 178
+    },
+    {
+        "page": 103,
+        "word_count": 0,
+        "text_length": 46
+    },
+    {
+        "page": 104,
+        "word_count": 53,
+        "text_length": 288
+    },
+    {
+        "page": 105,
+        "word_count": 16,
+        "text_length": 106
+    },
+    {
+        "page": 106,
+        "word_count": 88,
+        "text_length": 1996
+    },
+    {
+        "page": 107,
+        "word_count": 123,
+        "text_length": 1479
+    },
+    {
+        "page": 108,
+        "word_count": 119,
+        "text_length": 2261
+    },
+    {
+        "page": 109,
+        "word_count": 348,
+        "text_length": 1775
+    },
+    {
+        "page": 110,
+        "word_count": 110,
+        "text_length": 2278
+    },
+    {
+        "page": 111,
+        "word_count": 108,
+        "text_length": 848
+    },
+    {
+        "page": 112,
+        "word_count": 79,
+        "text_length": 1478
+    },
+    {
+        "page": 113,
+        "word_count": 142,
+        "text_length": 2210
+    },
+    {
+        "page": 114,
+        "word_count": 116,
+        "text_length": 2536
+    },
+    {
+        "page": 115,
+        "word_count": 368,
+        "text_length": 2367
+    },
+    {
+        "page": 116,
+        "word_count": 61,
+        "text_length": 813
+    },
+    {
+        "page": 117,
+        "word_count": 254,
+        "text_length": 1585
+    },
+    {
+        "page": 118,
+        "word_count": 53,
+        "text_length": 3407
+    },
+    {
+        "page": 119,
+        "word_count": 73,
+        "text_length": 398
+    },
+    {
+        "page": 120,
+        "word_count": 249,
+        "text_length": 1334
+    },
+    {
+        "page": 121,
+        "word_count": 113,
+        "text_length": 3544
+    },
+    {
+        "page": 122,
+        "word_count": 77,
+        "text_length": 3724
+    },
+    {
+        "page": 123,
+        "word_count": 16,
+        "text_length": 1497
+    },
+    {
+        "page": 124,
+        "word_count": 68,
+        "text_length": 281
+    },
+    {
+        "page": 125,
+        "word_count": 101,
+        "text_length": 4543
+    },
+    {
+        "page": 126,
+        "word_count": 118,
+        "text_length": 6836
+    },
+    {
+        "page": 127,
+        "word_count": 125,
+        "text_length": 4378
+    },
+    {
+        "page": 128,
+        "word_count": 238,
+        "text_length": 1913
+    },
+    {
+        "page": 129,
+        "word_count": 139,
+        "text_length": 5788
+    },
+    {
+        "page": 130,
+        "word_count": 226,
+        "text_length": 1746
+    },
+    {
+        "page": 131,
+        "word_count": 195,
+        "text_length": 1454
+    },
+    {
+        "page": 132,
+        "word_count": 98,
+        "text_length": 1510
+    },
+    {
+        "page": 133,
+        "word_count": 233,
+        "text_length": 1320
+    },
+    {
+        "page": 134,
+        "word_count": 154,
+        "text_length": 2471
+    },
+    {
+        "page": 135,
+        "word_count": 253,
+        "text_length": 1481
+    },
+    {
+        "page": 136,
+        "word_count": 162,
+        "text_length": 2167
+    },
+    {
+        "page": 137,
+        "word_count": 272,
+        "text_length": 1691
+    },
+    {
+        "page": 138,
+        "word_count": 134,
+        "text_length": 2697
+    },
+    {
+        "page": 139,
+        "word_count": 234,
+        "text_length": 2333
+    },
+    {
+        "page": 140,
+        "word_count": 127,
+        "text_length": 2626
+    },
+    {
+        "page": 141,
+        "word_count": 309,
+        "text_length": 1619
+    },
+    {
+        "page": 142,
+        "word_count": 100,
+        "text_length": 1464
+    },
+    {
+        "page": 143,
+        "word_count": 116,
+        "text_length": 1373
+    },
+    {
+        "page": 144,
+        "word_count": 102,
+        "text_length": 2168
+    },
+    {
+        "page": 145,
+        "word_count": 122,
+        "text_length": 2231
+    },
+    {
+        "page": 146,
+        "word_count": 19,
+        "text_length": 57
+    },
+    {
+        "page": 147,
+        "word_count": 135,
+        "text_length": 2047
+    },
+    {
+        "page": 148,
+        "word_count": 106,
+        "text_length": 2167
+    },
+    {
+        "page": 149,
+        "word_count": 34,
+        "text_length": 431
+    },
+    {
+        "page": 150,
+        "word_count": 105,
+        "text_length": 2243
+    },
+    {
+        "page": 151,
+        "word_count": 128,
+        "text_length": 2335
+    },
+    {
+        "page": 152,
+        "word_count": 199,
+        "text_length": 1096
+    },
+    {
+        "page": 153,
+        "word_count": 125,
+        "text_length": 1691
+    },
+    {
+        "page": 154,
+        "word_count": 120,
+        "text_length": 2127
+    },
+    {
+        "page": 155,
+        "word_count": 43,
+        "text_length": 529
+    },
+    {
+        "page": 156,
+        "word_count": 90,
+        "text_length": 1908
+    },
+    {
+        "page": 157,
+        "word_count": 275,
+        "text_length": 1624
+    },
+    {
+        "page": 158,
+        "word_count": 31,
+        "text_length": 458
+    },
+    {
+        "page": 159,
+        "word_count": 96,
+        "text_length": 1334
+    },
+    {
+        "page": 160,
+        "word_count": 88,
+        "text_length": 1435
+    },
+    {
+        "page": 161,
+        "word_count": 116,
+        "text_length": 1948
+    },
+    {
+        "page": 162,
+        "word_count": 118,
+        "text_length": 2344
+    },
+    {
+        "page": 163,
+        "word_count": 68,
+        "text_length": 396
+    },
+    {
+        "page": 164,
+        "word_count": 92,
+        "text_length": 1362
+    },
+    {
+        "page": 165,
+        "word_count": 84,
+        "text_length": 1299
+    },
+    {
+        "page": 166,
+        "word_count": 60,
+        "text_length": 1085
+    },
+    {
+        "page": 167,
+        "word_count": 56,
+        "text_length": 1176
+    },
+    {
+        "page": 168,
+        "word_count": 22,
+        "text_length": 380
+    },
+    {
+        "page": 169,
+        "word_count": 29,
+        "text_length": 158
+    },
+    {
+        "page": 170,
+        "word_count": 148,
+        "text_length": 1791
+    },
+    {
+        "page": 171,
+        "word_count": 265,
+        "text_length": 1316
+    },
+    {
+        "page": 172,
+        "word_count": 123,
+        "text_length": 1809
+    },
+    {
+        "page": 173,
+        "word_count": 226,
+        "text_length": 1406
+    },
+    {
+        "page": 174,
+        "word_count": 128,
+        "text_length": 1618
+    },
+    {
+        "page": 175,
+        "word_count": 315,
+        "text_length": 1690
+    },
+    {
+        "page": 176,
+        "word_count": 234,
+        "text_length": 1456
+    },
+    {
+        "page": 177,
+        "word_count": 96,
+        "text_length": 686
+    },
+    {
+        "page": 178,
+        "word_count": 101,
+        "text_length": 688
+    },
+    {
+        "page": 179,
+        "word_count": 98,
+        "text_length": 601
+    },
+    {
+        "page": 180,
+        "word_count": 155,
+        "text_length": 1160
+    },
+    {
+        "page": 181,
+        "word_count": 711,
+        "text_length": 4217
+    },
+    {
+        "page": 182,
+        "word_count": 69,
+        "text_length": 2353
+    },
+    {
+        "page": 183,
+        "word_count": 358,
+        "text_length": 4973
+    },
+    {
+        "page": 184,
+        "word_count": 66,
+        "text_length": 1992
+    },
+    {
+        "page": 185,
+        "word_count": 103,
+        "text_length": 1834
+    },
+    {
+        "page": 186,
+        "word_count": 107,
+        "text_length": 2822
+    },
+    {
+        "page": 187,
+        "word_count": 278,
+        "text_length": 1705
+    },
+    {
+        "page": 188,
+        "word_count": 82,
+        "text_length": 1116
+    },
+    {
+        "page": 189,
+        "word_count": 250,
+        "text_length": 1620
+    },
+    {
+        "page": 190,
+        "word_count": 88,
+        "text_length": 3121
+    },
+    {
+        "page": 191,
+        "word_count": 122,
+        "text_length": 2533
+    },
+    {
+        "page": 192,
+        "word_count": 96,
+        "text_length": 1850
+    },
+    {
+        "page": 193,
+        "word_count": 113,
+        "text_length": 1893
+    },
+    {
+        "page": 194,
+        "word_count": 78,
+        "text_length": 2615
+    },
+    {
+        "page": 195,
+        "word_count": 335,
+        "text_length": 1971
+    },
+    {
+        "page": 196,
+        "word_count": 114,
+        "text_length": 2180
+    },
+    {
+        "page": 197,
+        "word_count": 177,
+        "text_length": 872
+    },
+    {
+        "page": 198,
+        "word_count": 125,
+        "text_length": 3621
+    },
+    {
+        "page": 199,
+        "word_count": 128,
+        "text_length": 3012
+    },
+    {
+        "page": 200,
+        "word_count": 82,
+        "text_length": 2026
+    },
+    {
+        "page": 201,
+        "word_count": 64,
+        "text_length": 2955
+    },
+    {
+        "page": 202,
+        "word_count": 72,
+        "text_length": 1063
+    },
+    {
+        "page": 203,
+        "word_count": 109,
+        "text_length": 1606
+    },
+    {
+        "page": 204,
+        "word_count": 124,
+        "text_length": 1594
+    },
+    {
+        "page": 205,
+        "word_count": 312,
+        "text_length": 2004
+    },
+    {
+        "page": 206,
+        "word_count": 118,
+        "text_length": 2391
+    },
+    {
+        "page": 207,
+        "word_count": 315,
+        "text_length": 1993
+    },
+    {
+        "page": 208,
+        "word_count": 127,
+        "text_length": 2361
+    },
+    {
+        "page": 209,
+        "word_count": 299,
+        "text_length": 1961
+    },
+    {
+        "page": 210,
+        "word_count": 142,
+        "text_length": 2348
+    },
+    {
+        "page": 211,
+        "word_count": 172,
+        "text_length": 2583
+    },
+    {
+        "page": 212,
+        "word_count": 76,
+        "text_length": 2124
+    },
+    {
+        "page": 213,
+        "word_count": 320,
+        "text_length": 2059
+    },
+    {
+        "page": 214,
+        "word_count": 84,
+        "text_length": 2109
+    },
+    {
+        "page": 215,
+        "word_count": 305,
+        "text_length": 1950
+    },
+    {
+        "page": 216,
+        "word_count": 121,
+        "text_length": 2193
+    },
+    {
+        "page": 217,
+        "word_count": 130,
+        "text_length": 861
+    },
+    {
+        "page": 218,
+        "word_count": 41,
+        "text_length": 2043
+    },
+    {
+        "page": 219,
+        "word_count": 50,
+        "text_length": 398
+    },
+    {
+        "page": 220,
+        "word_count": 111,
+        "text_length": 757
+    },
+    {
+        "page": 221,
+        "word_count": 21,
+        "text_length": 1422
+    },
+    {
+        "page": 222,
+        "word_count": 56,
+        "text_length": 254
+    },
+    {
+        "page": 223,
+        "word_count": 210,
+        "text_length": 1494
+    },
+    {
+        "page": 224,
+        "word_count": 120,
+        "text_length": 4653
+    },
+    {
+        "page": 225,
+        "word_count": 61,
+        "text_length": 1048
+    },
+    {
+        "page": 226,
+        "word_count": 32,
+        "text_length": 125
+    },
+    {
+        "page": 227,
+        "word_count": 274,
+        "text_length": 1831
+    },
+    {
+        "page": 228,
+        "word_count": 153,
+        "text_length": 3363
+    },
+    {
+        "page": 229,
+        "word_count": 278,
+        "text_length": 4523
+    },
+    {
+        "page": 230,
+        "word_count": 392,
+        "text_length": 1955
+    },
+    {
+        "page": 231,
+        "word_count": 219,
+        "text_length": 4751
+    },
+    {
+        "page": 232,
+        "word_count": 190,
+        "text_length": 5166
+    },
+    {
+        "page": 233,
+        "word_count": 249,
+        "text_length": 5372
+    },
+    {
+        "page": 234,
+        "word_count": 248,
+        "text_length": 4776
+    },
+    {
+        "page": 235,
+        "word_count": 217,
+        "text_length": 4566
+    },
+    {
+        "page": 236,
+        "word_count": 206,
+        "text_length": 4932
+    },
+    {
+        "page": 237,
+        "word_count": 135,
+        "text_length": 2457
+    },
+    {
+        "page": 238,
+        "word_count": 102,
+        "text_length": 3162
+    },
+    {
+        "page": 239,
+        "word_count": 238,
+        "text_length": 1468
+    },
+    {
+        "page": 240,
+        "word_count": 222,
+        "text_length": 1528
+    },
+    {
+        "page": 241,
+        "word_count": 267,
+        "text_length": 1693
+    },
+    {
+        "page": 242,
+        "word_count": 223,
+        "text_length": 1410
+    },
+    {
+        "page": 243,
+        "word_count": 162,
+        "text_length": 1920
+    },
+    {
+        "page": 244,
+        "word_count": 219,
+        "text_length": 1399
+    },
+    {
+        "page": 245,
+        "word_count": 90,
+        "text_length": 1381
+    },
+    {
+        "page": 246,
+        "word_count": 86,
+        "text_length": 1999
+    },
+    {
+        "page": 247,
+        "word_count": 284,
+        "text_length": 1915
+    },
+    {
+        "page": 248,
+        "word_count": 192,
+        "text_length": 2625
+    },
+    {
+        "page": 249,
+        "word_count": 366,
+        "text_length": 2408
+    },
+    {
+        "page": 250,
+        "word_count": 306,
+        "text_length": 1845
+    },
+    {
+        "page": 251,
+        "word_count": 248,
+        "text_length": 1360
+    },
+    {
+        "page": 252,
+        "word_count": 100,
+        "text_length": 1898
+    },
+    {
+        "page": 253,
+        "word_count": 83,
+        "text_length": 1923
+    },
+    {
+        "page": 254,
+        "word_count": 332,
+        "text_length": 2209
+    },
+    {
+        "page": 255,
+        "word_count": 263,
+        "text_length": 1833
+    },
+    {
+        "page": 256,
+        "word_count": 367,
+        "text_length": 2289
+    },
+    {
+        "page": 257,
+        "word_count": 129,
+        "text_length": 2122
+    },
+    {
+        "page": 258,
+        "word_count": 258,
+        "text_length": 2055
+    },
+    {
+        "page": 259,
+        "word_count": 56,
+        "text_length": 1211
+    },
+    {
+        "page": 260,
+        "word_count": 224,
+        "text_length": 1378
+    },
+    {
+        "page": 261,
+        "word_count": 139,
+        "text_length": 2141
+    },
+    {
+        "page": 262,
+        "word_count": 81,
+        "text_length": 3932
+    },
+    {
+        "page": 263,
+        "word_count": 188,
+        "text_length": 4253
+    },
+    {
+        "page": 264,
+        "word_count": 72,
+        "text_length": 2941
+    },
+    {
+        "page": 265,
+        "word_count": 149,
+        "text_length": 904
+    },
+    {
+        "page": 266,
+        "word_count": 113,
+        "text_length": 2501
+    },
+    {
+        "page": 267,
+        "word_count": 135,
+        "text_length": 2808
+    },
+    {
+        "page": 268,
+        "word_count": 126,
+        "text_length": 2250
+    },
+    {
+        "page": 269,
+        "word_count": 142,
+        "text_length": 2439
+    },
+    {
+        "page": 270,
+        "word_count": 108,
+        "text_length": 2615
+    },
+    {
+        "page": 271,
+        "word_count": 125,
+        "text_length": 2363
+    },
+    {
+        "page": 272,
+        "word_count": 99,
+        "text_length": 2257
+    },
+    {
+        "page": 273,
+        "word_count": 131,
+        "text_length": 2477
+    },
+    {
+        "page": 274,
+        "word_count": 106,
+        "text_length": 2539
+    },
+    {
+        "page": 275,
+        "word_count": 325,
+        "text_length": 1816
+    },
+    {
+        "page": 276,
+        "word_count": 131,
+        "text_length": 2834
+    },
+    {
+        "page": 277,
+        "word_count": 98,
+        "text_length": 3240
+    },
+    {
+        "page": 278,
+        "word_count": 109,
+        "text_length": 2646
+    },
+    {
+        "page": 279,
+        "word_count": 74,
+        "text_length": 1532
+    },
+    {
+        "page": 280,
+        "word_count": 119,
+        "text_length": 4090
+    },
+    {
+        "page": 281,
+        "word_count": 248,
+        "text_length": 4844
+    },
+    {
+        "page": 282,
+        "word_count": 80,
+        "text_length": 2557
+    },
+    {
+        "page": 283,
+        "word_count": 146,
+        "text_length": 3225
+    },
+    {
+        "page": 284,
+        "word_count": 270,
+        "text_length": 1670
+    },
+    {
+        "page": 285,
+        "word_count": 329,
+        "text_length": 2272
+    },
+    {
+        "page": 286,
+        "word_count": 202,
+        "text_length": 6385
+    },
+    {
+        "page": 287,
+        "word_count": 192,
+        "text_length": 2024
+    },
+    {
+        "page": 288,
+        "word_count": 273,
+        "text_length": 1616
+    },
+    {
+        "page": 289,
+        "word_count": 349,
+        "text_length": 2350
+    },
+    {
+        "page": 290,
+        "word_count": 78,
+        "text_length": 4461
+    },
+    {
+        "page": 291,
+        "word_count": 111,
+        "text_length": 3553
+    },
+    {
+        "page": 292,
+        "word_count": 140,
+        "text_length": 4183
+    },
+    {
+        "page": 293,
+        "word_count": 137,
+        "text_length": 2276
+    },
+    {
+        "page": 294,
+        "word_count": 99,
+        "text_length": 2884
+    },
+    {
+        "page": 295,
+        "word_count": 167,
+        "text_length": 3252
+    },
+    {
+        "page": 296,
+        "word_count": 124,
+        "text_length": 2622
+    },
+    {
+        "page": 297,
+        "word_count": 199,
+        "text_length": 4568
+    },
+    {
+        "page": 298,
+        "word_count": 66,
+        "text_length": 2304
+    },
+    {
+        "page": 299,
+        "word_count": 121,
+        "text_length": 2656
+    },
+    {
+        "page": 300,
+        "word_count": 43,
+        "text_length": 884
+    },
+    {
+        "page": 301,
+        "word_count": 135,
+        "text_length": 2043
+    },
+    {
+        "page": 302,
+        "word_count": 104,
+        "text_length": 2053
+    },
+    {
+        "page": 303,
+        "word_count": 154,
+        "text_length": 3043
+    },
+    {
+        "page": 304,
+        "word_count": 293,
+        "text_length": 1926
+    },
+    {
+        "page": 305,
+        "word_count": 347,
+        "text_length": 2198
+    },
+    {
+        "page": 306,
+        "word_count": 113,
+        "text_length": 2256
+    },
+    {
+        "page": 307,
+        "word_count": 295,
+        "text_length": 2079
+    },
+    {
+        "page": 308,
+        "word_count": 121,
+        "text_length": 2492
+    },
+    {
+        "page": 309,
+        "word_count": 73,
+        "text_length": 1120
+    },
+    {
+        "page": 310,
+        "word_count": 92,
+        "text_length": 2321
+    },
+    {
+        "page": 311,
+        "word_count": 188,
+        "text_length": 4614
+    },
+    {
+        "page": 312,
+        "word_count": 84,
+        "text_length": 2569
+    },
+    {
+        "page": 313,
+        "word_count": 68,
+        "text_length": 1623
+    },
+    {
+        "page": 314,
+        "word_count": 185,
+        "text_length": 1227
+    },
+    {
+        "page": 315,
+        "word_count": 134,
+        "text_length": 1954
+    },
+    {
+        "page": 316,
+        "word_count": 374,
+        "text_length": 2258
+    },
+    {
+        "page": 317,
+        "word_count": 140,
+        "text_length": 2327
+    },
+    {
+        "page": 318,
+        "word_count": 317,
+        "text_length": 1914
+    },
+    {
+        "page": 319,
+        "word_count": 351,
+        "text_length": 2166
+    },
+    {
+        "page": 320,
+        "word_count": 269,
+        "text_length": 1811
+    },
+    {
+        "page": 321,
+        "word_count": 301,
+        "text_length": 1846
+    },
+    {
+        "page": 322,
+        "word_count": 109,
+        "text_length": 2379
+    },
+    {
+        "page": 323,
+        "word_count": 141,
+        "text_length": 2234
+    },
+    {
+        "page": 324,
+        "word_count": 83,
+        "text_length": 2315
+    },
+    {
+        "page": 325,
+        "word_count": 322,
+        "text_length": 1935
+    },
+    {
+        "page": 326,
+        "word_count": 101,
+        "text_length": 3681
+    },
+    {
+        "page": 327,
+        "word_count": 117,
+        "text_length": 2728
+    },
+    {
+        "page": 328,
+        "word_count": 139,
+        "text_length": 3304
+    },
+    {
+        "page": 329,
+        "word_count": 242,
+        "text_length": 4312
+    },
+    {
+        "page": 330,
+        "word_count": 92,
+        "text_length": 5334
+    },
+    {
+        "page": 331,
+        "word_count": 126,
+        "text_length": 2521
+    },
+    {
+        "page": 332,
+        "word_count": 163,
+        "text_length": 3250
+    },
+    {
+        "page": 333,
+        "word_count": 270,
+        "text_length": 1659
+    },
+    {
+        "page": 334,
+        "word_count": 305,
+        "text_length": 2148
+    },
+    {
+        "page": 335,
+        "word_count": 203,
+        "text_length": 4054
+    },
+    {
+        "page": 336,
+        "word_count": 118,
+        "text_length": 2743
+    },
+    {
+        "page": 337,
+        "word_count": 313,
+        "text_length": 2049
+    },
+    {
+        "page": 338,
+        "word_count": 329,
+        "text_length": 2010
+    },
+    {
+        "page": 339,
+        "word_count": 246,
+        "text_length": 5330
+    },
+    {
+        "page": 340,
+        "word_count": 102,
+        "text_length": 4193
+    },
+    {
+        "page": 341,
+        "word_count": 162,
+        "text_length": 3634
+    },
+    {
+        "page": 342,
+        "word_count": 136,
+        "text_length": 2688
+    },
+    {
+        "page": 343,
+        "word_count": 98,
+        "text_length": 2911
+    },
+    {
+        "page": 344,
+        "word_count": 119,
+        "text_length": 3175
+    },
+    {
+        "page": 345,
+        "word_count": 324,
+        "text_length": 2117
+    },
+    {
+        "page": 346,
+        "word_count": 137,
+        "text_length": 3971
+    },
+    {
+        "page": 347,
+        "word_count": 114,
+        "text_length": 2590
+    },
+    {
+        "page": 348,
+        "word_count": 76,
+        "text_length": 2473
+    },
+    {
+        "page": 349,
+        "word_count": 55,
+        "text_length": 898
+    },
+    {
+        "page": 350,
+        "word_count": 105,
+        "text_length": 2101
+    },
+    {
+        "page": 351,
+        "word_count": 151,
+        "text_length": 2623
+    },
+    {
+        "page": 352,
+        "word_count": 378,
+        "text_length": 2576
+    },
+    {
+        "page": 353,
+        "word_count": 316,
+        "text_length": 2358
+    },
+    {
+        "page": 354,
+        "word_count": 97,
+        "text_length": 2841
+    },
+    {
+        "page": 355,
+        "word_count": 143,
+        "text_length": 3044
+    },
+    {
+        "page": 356,
+        "word_count": 130,
+        "text_length": 3383
+    },
+    {
+        "page": 357,
+        "word_count": 350,
+        "text_length": 2634
+    },
+    {
+        "page": 358,
+        "word_count": 113,
+        "text_length": 2758
+    },
+    {
+        "page": 359,
+        "word_count": 127,
+        "text_length": 2695
+    },
+    {
+        "page": 360,
+        "word_count": 69,
+        "text_length": 1245
+    },
+    {
+        "page": 361,
+        "word_count": 148,
+        "text_length": 4287
+    },
+    {
+        "page": 362,
+        "word_count": 245,
+        "text_length": 6066
+    },
+    {
+        "page": 363,
+        "word_count": 152,
+        "text_length": 3417
+    },
+    {
+        "page": 364,
+        "word_count": 101,
+        "text_length": 4970
+    },
+    {
+        "page": 365,
+        "word_count": 164,
+        "text_length": 3701
+    },
+    {
+        "page": 366,
+        "word_count": 165,
+        "text_length": 4093
+    },
+    {
+        "page": 367,
+        "word_count": 155,
+        "text_length": 3748
+    },
+    {
+        "page": 368,
+        "word_count": 211,
+        "text_length": 6182
+    },
+    {
+        "page": 369,
+        "word_count": 295,
+        "text_length": 2148
+    },
+    {
+        "page": 370,
+        "word_count": 107,
+        "text_length": 3087
+    },
+    {
+        "page": 371,
+        "word_count": 165,
+        "text_length": 3590
+    },
+    {
+        "page": 372,
+        "word_count": 159,
+        "text_length": 3240
+    },
+    {
+        "page": 373,
+        "word_count": 404,
+        "text_length": 2547
+    },
+    {
+        "page": 374,
+        "word_count": 125,
+        "text_length": 2932
+    },
+    {
+        "page": 375,
+        "word_count": 328,
+        "text_length": 2710
+    },
+    {
+        "page": 376,
+        "word_count": 321,
+        "text_length": 2260
+    },
+    {
+        "page": 377,
+        "word_count": 167,
+        "text_length": 3290
+    },
+    {
+        "page": 378,
+        "word_count": 262,
+        "text_length": 1895
+    },
+    {
+        "page": 379,
+        "word_count": 190,
+        "text_length": 4717
+    },
+    {
+        "page": 380,
+        "word_count": 472,
+        "text_length": 2397
+    },
+    {
+        "page": 381,
+        "word_count": 237,
+        "text_length": 3902
+    },
+    {
+        "page": 382,
+        "word_count": 155,
+        "text_length": 3468
+    },
+    {
+        "page": 383,
+        "word_count": 208,
+        "text_length": 4966
+    },
+    {
+        "page": 384,
+        "word_count": 145,
+        "text_length": 3739
+    },
+    {
+        "page": 385,
+        "word_count": 130,
+        "text_length": 1571
+    },
+    {
+        "page": 386,
+        "word_count": 109,
+        "text_length": 2461
+    },
+    {
+        "page": 387,
+        "word_count": 136,
+        "text_length": 3129
+    },
+    {
+        "page": 388,
+        "word_count": 77,
+        "text_length": 487
+    },
+    {
+        "page": 389,
+        "word_count": 125,
+        "text_length": 2851
+    },
+    {
+        "page": 390,
+        "word_count": 274,
+        "text_length": 1792
+    },
+    {
+        "page": 391,
+        "word_count": 86,
+        "text_length": 1354
+    },
+    {
+        "page": 392,
+        "word_count": 201,
+        "text_length": 1107
+    },
+    {
+        "page": 393,
+        "word_count": 105,
+        "text_length": 2878
+    },
+    {
+        "page": 394,
+        "word_count": 250,
+        "text_length": 1658
+    },
+    {
+        "page": 395,
+        "word_count": 177,
+        "text_length": 3951
+    },
+    {
+        "page": 396,
+        "word_count": 75,
+        "text_length": 405
+    },
+    {
+        "page": 397,
+        "word_count": 103,
+        "text_length": 2819
+    },
+    {
+        "page": 398,
+        "word_count": 99,
+        "text_length": 2885
+    },
+    {
+        "page": 399,
+        "word_count": 115,
+        "text_length": 2756
+    },
+    {
+        "page": 400,
+        "word_count": 154,
+        "text_length": 2232
+    },
+    {
+        "page": 401,
+        "word_count": 246,
+        "text_length": 1514
+    },
+    {
+        "page": 402,
+        "word_count": 268,
+        "text_length": 1565
+    },
+    {
+        "page": 403,
+        "word_count": 261,
+        "text_length": 1561
+    },
+    {
+        "page": 404,
+        "word_count": 92,
+        "text_length": 2026
+    },
+    {
+        "page": 405,
+        "word_count": 121,
+        "text_length": 2781
+    },
+    {
+        "page": 406,
+        "word_count": 95,
+        "text_length": 2655
+    },
+    {
+        "page": 407,
+        "word_count": 323,
+        "text_length": 1970
+    },
+    {
+        "page": 408,
+        "word_count": 257,
+        "text_length": 2021
+    },
+    {
+        "page": 409,
+        "word_count": 310,
+        "text_length": 2002
+    },
+    {
+        "page": 410,
+        "word_count": 112,
+        "text_length": 2451
+    },
+    {
+        "page": 411,
+        "word_count": 464,
+        "text_length": 2926
+    },
+    {
+        "page": 412,
+        "word_count": 100,
+        "text_length": 2697
+    },
+    {
+        "page": 413,
+        "word_count": 410,
+        "text_length": 2818
+    },
+    {
+        "page": 414,
+        "word_count": 138,
+        "text_length": 2776
+    },
+    {
+        "page": 415,
+        "word_count": 110,
+        "text_length": 2130
+    },
+    {
+        "page": 416,
+        "word_count": 22,
+        "text_length": 139
+    },
+    {
+        "page": 417,
+        "word_count": 210,
+        "text_length": 2836
+    },
+    {
+        "page": 418,
+        "word_count": 237,
+        "text_length": 4320
+    },
+    {
+        "page": 419,
+        "word_count": 200,
+        "text_length": 3852
+    },
+    {
+        "page": 420,
+        "word_count": 157,
+        "text_length": 3035
+    },
+    {
+        "page": 421,
+        "word_count": 282,
+        "text_length": 3427
+    },
+    {
+        "page": 422,
+        "word_count": 72,
+        "text_length": 1498
+    },
+    {
+        "page": 423,
+        "word_count": 331,
+        "text_length": 1983
+    },
+    {
+        "page": 424,
+        "word_count": 377,
+        "text_length": 2101
+    },
+    {
+        "page": 425,
+        "word_count": 409,
+        "text_length": 2252
+    },
+    {
+        "page": 426,
+        "word_count": 262,
+        "text_length": 1432
+    },
+    {
+        "page": 427,
+        "word_count": 355,
+        "text_length": 2002
+    },
+    {
+        "page": 428,
+        "word_count": 361,
+        "text_length": 2014
+    },
+    {
+        "page": 429,
+        "word_count": 282,
+        "text_length": 1615
+    },
+    {
+        "page": 430,
+        "word_count": 374,
+        "text_length": 2354
+    },
+    {
+        "page": 431,
+        "word_count": 316,
+        "text_length": 1686
+    },
+    {
+        "page": 432,
+        "word_count": 335,
+        "text_length": 1893
+    },
+    {
+        "page": 433,
+        "word_count": 248,
+        "text_length": 1536
+    },
+    {
+        "page": 434,
+        "word_count": 65,
+        "text_length": 637
+    },
+    {
+        "page": 435,
+        "word_count": 141,
+        "text_length": 2258
+    },
+    {
+        "page": 436,
+        "word_count": 92,
+        "text_length": 1890
+    },
+    {
+        "page": 437,
+        "word_count": 56,
+        "text_length": 309
+    },
+    {
+        "page": 438,
+        "word_count": 199,
+        "text_length": 1520
+    },
+    {
+        "page": 439,
+        "word_count": 261,
+        "text_length": 1853
+    },
+    {
+        "page": 440,
+        "word_count": 85,
+        "text_length": 629
+    },
+    {
+        "page": 441,
+        "word_count": 71,
+        "text_length": 1359
+    },
+    {
+        "page": 442,
+        "word_count": 146,
+        "text_length": 4415
+    },
+    {
+        "page": 443,
+        "word_count": 338,
+        "text_length": 2851
+    },
+    {
+        "page": 444,
+        "word_count": 82,
+        "text_length": 1693
+    },
+    {
+        "page": 445,
+        "word_count": 136,
+        "text_length": 2934
+    },
+    {
+        "page": 446,
+        "word_count": 82,
+        "text_length": 1456
+    },
+    {
+        "page": 447,
+        "word_count": 106,
+        "text_length": 1260
+    },
+    {
+        "page": 448,
+        "word_count": 140,
+        "text_length": 4047
+    },
+    {
+        "page": 449,
+        "word_count": 147,
+        "text_length": 1107
+    },
+    {
+        "page": 450,
+        "word_count": 158,
+        "text_length": 1105
+    },
+    {
+        "page": 451,
+        "word_count": 106,
+        "text_length": 1584
+    },
+    {
+        "page": 452,
+        "word_count": 92,
+        "text_length": 1470
+    },
+    {
+        "page": 453,
+        "word_count": 391,
+        "text_length": 2595
+    },
+    {
+        "page": 454,
+        "word_count": 142,
+        "text_length": 2507
+    },
+    {
+        "page": 455,
+        "word_count": 333,
+        "text_length": 2077
+    },
+    {
+        "page": 456,
+        "word_count": 106,
+        "text_length": 2246
+    },
+    {
+        "page": 457,
+        "word_count": 303,
+        "text_length": 1932
+    },
+    {
+        "page": 458,
+        "word_count": 94,
+        "text_length": 2036
+    },
+    {
+        "page": 459,
+        "word_count": 296,
+        "text_length": 1948
+    },
+    {
+        "page": 460,
+        "word_count": 100,
+        "text_length": 2107
+    },
+    {
+        "page": 461,
+        "word_count": 312,
+        "text_length": 1982
+    },
+    {
+        "page": 462,
+        "word_count": 134,
+        "text_length": 2681
+    },
+    {
+        "page": 463,
+        "word_count": 264,
+        "text_length": 1702
+    },
+    {
+        "page": 464,
+        "word_count": 92,
+        "text_length": 2127
+    },
+    {
+        "page": 465,
+        "word_count": 85,
+        "text_length": 505
+    },
+    {
+        "page": 466,
+        "word_count": 87,
+        "text_length": 2161
+    },
+    {
+        "page": 467,
+        "word_count": 101,
+        "text_length": 2082
+    },
+    {
+        "page": 468,
+        "word_count": 30,
+        "text_length": 209
+    },
+    {
+        "page": 469,
+        "word_count": 62,
+        "text_length": 940
+    },
+    {
+        "page": 470,
+        "word_count": 141,
+        "text_length": 779
+    },
+    {
+        "page": 471,
+        "word_count": 33,
+        "text_length": 2658
+    },
+    {
+        "page": 472,
+        "word_count": 53,
+        "text_length": 357
+    },
+    {
+        "page": 473,
+        "word_count": 60,
+        "text_length": 1364
+    },
+    {
+        "page": 474,
+        "word_count": 58,
+        "text_length": 2638
+    },
+    {
+        "page": 475,
+        "word_count": 41,
+        "text_length": 211
+    },
+    {
+        "page": 476,
+        "word_count": 104,
+        "text_length": 2342
+    },
+    {
+        "page": 477,
+        "word_count": 0,
+        "text_length": 46
+    },
+    {
+        "page": 478,
+        "word_count": 152,
+        "text_length": 4157
+    },
+    {
+        "page": 479,
+        "word_count": 147,
+        "text_length": 2953
+    },
+    {
+        "page": 480,
+        "word_count": 213,
+        "text_length": 6070
+    },
+    {
+        "page": 481,
+        "word_count": 225,
+        "text_length": 5127
+    },
+    {
+        "page": 482,
+        "word_count": 219,
+        "text_length": 5725
+    },
+    {
+        "page": 483,
+        "word_count": 207,
+        "text_length": 4020
+    },
+    {
+        "page": 484,
+        "word_count": 133,
+        "text_length": 3505
+    },
+    {
+        "page": 485,
+        "word_count": 179,
+        "text_length": 4571
+    },
+    {
+        "page": 486,
+        "word_count": 111,
+        "text_length": 3048
+    },
+    {
+        "page": 487,
+        "word_count": 49,
+        "text_length": 1086
+    },
+    {
+        "page": 488,
+        "word_count": 412,
+        "text_length": 2690
+    },
+    {
+        "page": 489,
+        "word_count": 275,
+        "text_length": 1688
+    },
+    {
+        "page": 490,
+        "word_count": 32,
+        "text_length": 256
+    },
+    {
+        "page": 491,
+        "word_count": 54,
+        "text_length": 305
+    },
+    {
+        "page": 492,
+        "word_count": 163,
+        "text_length": 4070
+    },
+    {
+        "page": 493,
+        "word_count": 367,
+        "text_length": 3049
+    },
+    {
+        "page": 494,
+        "word_count": 46,
+        "text_length": 2119
+    },
+    {
+        "page": 495,
+        "word_count": 80,
+        "text_length": 1330
+    },
+    {
+        "page": 496,
+        "word_count": 109,
+        "text_length": 2409
+    },
+    {
+        "page": 497,
+        "word_count": 169,
+        "text_length": 1140
+    },
+    {
+        "page": 498,
+        "word_count": 60,
+        "text_length": 2208
+    },
+    {
+        "page": 499,
+        "word_count": 153,
+        "text_length": 4020
+    },
+    {
+        "page": 500,
+        "word_count": 60,
+        "text_length": 1299
+    },
+    {
+        "page": 501,
+        "word_count": 65,
+        "text_length": 1666
+    },
+    {
+        "page": 502,
+        "word_count": 100,
+        "text_length": 2441
+    },
+    {
+        "page": 503,
+        "word_count": 140,
+        "text_length": 2277
+    },
+    {
+        "page": 504,
+        "word_count": 111,
+        "text_length": 2571
+    },
+    {
+        "page": 505,
+        "word_count": 135,
+        "text_length": 2516
+    },
+    {
+        "page": 506,
+        "word_count": 83,
+        "text_length": 2426
+    },
+    {
+        "page": 507,
+        "word_count": 119,
+        "text_length": 2073
+    },
+    {
+        "page": 508,
+        "word_count": 73,
+        "text_length": 2418
+    },
+    {
+        "page": 509,
+        "word_count": 110,
+        "text_length": 2234
+    },
+    {
+        "page": 510,
+        "word_count": 81,
+        "text_length": 2471
+    },
+    {
+        "page": 511,
+        "word_count": 140,
+        "text_length": 2308
+    },
+    {
+        "page": 512,
+        "word_count": 119,
+        "text_length": 2187
+    },
+    {
+        "page": 513,
+        "word_count": 120,
+        "text_length": 2196
+    },
+    {
+        "page": 514,
+        "word_count": 46,
+        "text_length": 528
+    },
+    {
+        "page": 515,
+        "word_count": 137,
+        "text_length": 2119
+    },
+    {
+        "page": 516,
+        "word_count": 133,
+        "text_length": 2485
+    },
+    {
+        "page": 517,
+        "word_count": 86,
+        "text_length": 514
+    },
+    {
+        "page": 518,
+        "word_count": 42,
+        "text_length": 1025
+    },
+    {
+        "page": 519,
+        "word_count": 129,
+        "text_length": 827
+    },
+    {
+        "page": 520,
+        "word_count": 64,
+        "text_length": 2817
+    },
+    {
+        "page": 521,
+        "word_count": 38,
+        "text_length": 463
+    },
+    {
+        "page": 522,
+        "word_count": 102,
+        "text_length": 627
+    },
+    {
+        "page": 523,
+        "word_count": 51,
+        "text_length": 2612
+    },
+    {
+        "page": 524,
+        "word_count": 100,
+        "text_length": 584
+    },
+    {
+        "page": 525,
+        "word_count": 309,
+        "text_length": 1931
+    },
+    {
+        "page": 526,
+        "word_count": 572,
+        "text_length": 3279
+    },
+    {
+        "page": 527,
+        "word_count": 168,
+        "text_length": 2766
+    },
+    {
+        "page": 528,
+        "word_count": 203,
+        "text_length": 4309
+    },
+    {
+        "page": 529,
+        "word_count": 297,
+        "text_length": 6063
+    },
+    {
+        "page": 530,
+        "word_count": 181,
+        "text_length": 5782
+    },
+    {
+        "page": 531,
+        "word_count": 262,
+        "text_length": 4397
+    },
+    {
+        "page": 532,
+        "word_count": 104,
+        "text_length": 3694
+    },
+    {
+        "page": 533,
+        "word_count": 234,
+        "text_length": 4342
+    },
+    {
+        "page": 534,
+        "word_count": 158,
+        "text_length": 3957
+    },
+    {
+        "page": 535,
+        "word_count": 134,
+        "text_length": 3293
+    },
+    {
+        "page": 536,
+        "word_count": 358,
+        "text_length": 2367
+    },
+    {
+        "page": 537,
+        "word_count": 126,
+        "text_length": 2225
+    },
+    {
+        "page": 538,
+        "word_count": 24,
+        "text_length": 116
+    },
+    {
+        "page": 539,
+        "word_count": 49,
+        "text_length": 1255
+    },
+    {
+        "page": 540,
+        "word_count": 71,
+        "text_length": 1628
+    },
+    {
+        "page": 541,
+        "word_count": 56,
+        "text_length": 1018
+    },
+    {
+        "page": 542,
+        "word_count": 71,
+        "text_length": 723
+    },
+    {
+        "page": 543,
+        "word_count": 310,
+        "text_length": 3917
+    },
+    {
+        "page": 544,
+        "word_count": 212,
+        "text_length": 1146
+    }
+]
