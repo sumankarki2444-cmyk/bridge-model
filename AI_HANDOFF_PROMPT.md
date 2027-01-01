@@ -1,5 +1,5 @@
 # AI HANDOFF PROMPT — Sunkoshi River Bridge Thesis
-_Auto-generated on 2027-01-01 14:50:36 | Latest Note: Completed extraction and visual PDF verification of all 4 sections (hydraulics/scour, geotech/boreholes, materials/seismic, foundation/piles) and logged R-01..R-14 irregularities._
+_Auto-generated on 2027-01-01 16:46:44 | Latest Note: Logged scour FOS clarification (7.18+2.0=9.18 m), assumed soil gamma=20.0 kN/m^3, and tentative ULS max axial load 30608.7 kN (flagged R-16 as possible error source)._
 
 ## 1. Project Rules (`AGENTS.md`)
 # Agent Instructions — Sunkoshi Bridge Foundation Thesis
@@ -23,27 +23,26 @@ _Auto-generated on 2027-01-01 14:50:36 | Latest Note: Completed extraction and v
 ## 2. Live Status (`CURRENT_STATE.md`)
 # Current Project State
 
-**Active Phase:** Ready for OpenSeesPy Layer 1 Modeling (Data Extraction & Verification Complete)
+**Active Phase:** Phase 2 Extraction Complete — Awaiting Final Sign-Off Before Soil-Spring Computation
 
 ## Completed
 - [x] Moved project to `/Users/sumankarki/Projects/Sunkoshi_Research` and connected GitHub (`bridge-model`).
 - [x] Completed full PDF scan (`fast_scan.py`) and built `extracted_data/audit_index.md`.
 - [x] Initialized `AGENTS.md`, `CURRENT_STATE.md`, `docs/01..04_*.md`, and `scripts/update_handoff.py`.
 - [x] Fixed `PAGE_HEADER_RE` in `scripts/slice_sections.py` and generated all 4 topic Markdown files (`544` pages detected, `missing: []`).
-- [x] Extracted & verified all 4 section files (`01_hydraulics_scour.md`, `02_geotech_boreholes.md`, `03_materials_seismic.md`, `04_foundation_piles.md`) against rendered PDF pages (`28–29, 56, 59–61, 106, 258, 356, 397, 406–407`).
-- [x] Populated `extracted_data/verification_register.csv` and `docs/01_inputs_and_codes.md`.
-- [x] Logged all report discrepancies, typos, and OCR traps (`R-01` to `R-14`) in `docs/04_failure_and_debug_log.md`.
+- [x] Completed Phase 2 extraction across all 5 core input blocks (A–E) into `extracted_data/verification_register.csv` (71 rows, no duplicates) and `docs/01_inputs_and_codes.md`.
+- [x] Documented team decisions: liquefaction non-liquefiable (p. 39), `Vs`/cyclic tests to use standard empirical correlations, **human-modified damping = 5%** (overriding 15%), pier scour `9.18 m` (`7.18 + 2.0 m` assumed FOS), assumed soil $\gamma = 20.0\text{ kN/m}^3$ (vs `18.0` Geotech), and tentative ULS max axial `30608.7 kN` ($P_{\max(LL)}$, flagged as possible error source `R-16`).
+- [x] Logged all report discrepancies, typos, OCR traps, and human overrides (`R-01` to `R-16`) in `docs/04_failure_and_debug_log.md`.
 
 ## Immediate Next Steps
-- [ ] User pushes updated repo to GitHub.
-- [ ] Install `openseespy`, `pandas`, `matplotlib`, `scipy`, `opstool` in `sunkoshi-env`.
-- [ ] Build Layer 1 single-pile benchmark (`1.20 m` dia, `M35`/`Fe 500`, `40–#25`, BNWF *p-y*/*t-z*/*q-z* springs).
+- [ ] Double-check tentative ULS max axial (`30608.7 kN`) / side-to-side worst-case if modeling errors appear (`R-16`).
+- [ ] Install `openseespy`, `pandas`, `matplotlib`, `scipy`, `opstool` in `sunkoshi-env` and build Layer 1 single-pile BNWF soil-spring benchmark.
 
 ## 3. Living Docs (`docs/`)
-- **`docs/01_inputs_and_codes.md`** (100 lines, updated 2027-01-01 14:49, `MISSING`: 2)
+- **`docs/01_inputs_and_codes.md`** (137 lines, updated 2027-01-01 16:46, `MISSING`: 1)
 - **`docs/02_math_and_logic.md`** (5 lines, updated 2027-01-01 12:34, `MISSING`: 0)
 - **`docs/03_tools_and_libraries.md`** (4 lines, updated 2027-01-01 12:34, `MISSING`: 0)
-- **`docs/04_failure_and_debug_log.md`** (25 lines, updated 2027-01-01 14:49, `MISSING`: 1)
+- **`docs/04_failure_and_debug_log.md`** (27 lines, updated 2027-01-01 16:46, `MISSING`: 1)
 
 ## 4. Scripts (`scripts/`)
 - **`scripts/build_audit_index.py`**: No docstring yet.
@@ -54,7 +53,7 @@ _Auto-generated on 2027-01-01 14:50:36 | Latest Note: Completed extraction and v
 
 ## 5. Datasets (`extracted_data/`)
 - **`extracted_data/audit_index.md`**: Markdown (119 lines)
-- **`extracted_data/verification_register.csv`**: 54 rows
+- **`extracted_data/verification_register.csv`**: 71 rows
 
 ## 6. PDF Scan (`fast_scan/summary.json`)
 ```json
@@ -67,8 +66,8 @@ _Auto-generated on 2027-01-01 14:50:36 | Latest Note: Completed extraction and v
 ```
 
 ## 7. Recent Git Commits
+- 7b83b76 | 2027-01-01 | slicicing and verification of all 4  sections
 - a4eafac | 2027-01-01 | adding agents,ai handoff,current status and gitinore and update handoff file
 - 547657a | 2027-01-01 | reference
 - f05f63b | 2027-01-01 | Ignore large design report
 - 3928c73 | 2027-01-01 | Merge remote GitHub history with local project
-- dea9809 | 2027-01-01 | Initial commit

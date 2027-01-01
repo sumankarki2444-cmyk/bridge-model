@@ -1,55 +1,72 @@
 Parameter,Value,Units,PDF_Page,Source_Type,Verified_In_PDF,Verified_By,Notes
-100-Year Return Period Flood Discharge (Q),8912,m^3/s,"19, 23, 28",Hydrological Study Report (Summary Table 1.8),Verified_Visual_PDF,User + Agent (rendered p. 28),Row 11 p. 28 prints 8912 cumec; Gumbel method after catchment area ratio (p. 19)
-Design Discharge (Qd),10783,m^3/s,"19, 23, 29",Hydrological Study Report (Summary Table 1.8),Verified_Visual_PDF,User + Agent (rendered p. 29),Row 12 p. 29 prints 10783 cumec (+10% sediment +10% climate change per DoR 2022)
-Discharge for Scour Calculation (Qs),10497,m^3/s,"23, 29",Hydrological Study Report (Summary Table 1.8),Verified_Visual_PDF,User + Agent (rendered p. 29),Row 13 p. 29 prints 10497 cumec (+17.79% for catchment 10000-40000 km^2 per DoR 2022)
-Specific Discharge (q),60.33,m^3/s/m,24,Hydrological Study Report (OCR),Pending_PDF_Check,,Discharge per unit width (Qs / T = 10497 / 174 = 60.33); OCR unit printed as mésim
-High Flood Level without Bridge (HFL_wob),332.62,m,"24, 28, 29",Hydrological Study Report (Summary Table 1.8),Verified_Visual_PDF,User + Agent (rendered pp. 28-29),Row 18 p. 29 and HFL column p. 28
-High Flood Level with Bridge (HFL_wb),332.73,m,"24, 29, 302, 325",Hydrological Study Report (Summary Table 1.8),Verified_Visual_PDF,User + Agent (rendered p. 29),Row 24 p. 29 prints 332.73 masl; afflux reported as 0.10 m on p. 22 (0.11 m rounding diff)
-Lowest Bed Level (LBL),318.51,m,"24, 29",Hydrological Study Report (Summary Table 1.8),Verified_Visual_PDF,User + Agent (rendered p. 29),Row 17 p. 29 prints 318.51 masl (p. 325 OCR garbled with abutment AGL 337.53 m)
-Mean Bed Level (MBL),318.55,m,24,Hydrological Study Report (OCR),Pending_PDF_Check,,Datum elevation in m
-Design Flow Velocity without Bridge (v1),5.95,m/s,"24, 25, 29",Hydrological Study Report (Summary Table 1.8),Verified_Visual_PDF,User + Agent (rendered p. 29),Row 20 p. 29 prints 5.95 m/s
-Design Flow Velocity with Bridge (v2),6.17,m/s,"24, 29",Hydrological Study Report (Summary Table 1.8),Verified_Visual_PDF,User + Agent (rendered p. 29),Row 26 p. 29 prints 6.17 m/s
-Median Bed Material Size (D50 / dm),15.00,mm,"24, 29",Hydrological Study Report (Summary Table 1.8),Verified_Visual_PDF,User + Agent (rendered p. 29),Row 14 p. 29 prints 15.00 mm
-Bed Material Size (D90),65.00,mm,"24, 29",Hydrological Study Report (Summary Table 1.8),Verified_Visual_PDF,User + Agent (rendered p. 29),Row 15 p. 29 prints 65.00 mm
-Lacey's Silt Factor (f / Ksf),6.82,dimensionless,"24, 29",Hydrological Study Report (Summary Table 1.8),Verified_Visual_PDF,User + Agent (rendered p. 29),Row 16 p. 29 (report typo prints unit 'masl'); Ksf = 1.76 * sqrt(15) = 6.816
-Lacey's Mean Scour Depth below HFL (d_sm / Yms),10.65,m,24,Hydrological Study Report (OCR),Pending_PDF_Check,,Verify in PDF p. 24: formula 1.34 * (60.33^2 / 6.82)^(1/3) gives ~10.87 m vs OCR 10.65 m
-Scour Depth - L+C+CSU (Abutment),13.52,m,"28, 302, 325",Hydrological Study Report (Table 1.5.3.4b),Verified_Visual_PDF,User + Agent (rendered p. 28),L+C+CSU Abutment Total Scour = 13.52 m (Scour Level = 319.100 m)
-Scour Depth - L+C+CSU (Pier),17.32,m,28,Hydrological Study Report (Table 1.5.3.4b),Verified_Visual_PDF,User + Agent (rendered p. 28),L+C+CSU Pier Total Scour = 17.32 m below HFL (Scour Level = 315.30 m)
-Maximum Scour Depth - Pier from HFL (d_max),21.29,m,"28, 29",Hydrological Study Report (Summary Table 1.8 & Lacey L),Verified_Visual_PDF,User + Agent (rendered pp. 28-29),Row 31 p. 29 (OCR misread 21.29 as 21.20); 7.18 m below bed level (Row 32); Pier Scour Level = 311.33 masl (Row 33)
-Maximum Scour Depth - Abutment from HFL (d_max),13.52,m,"28, 29",Hydrological Study Report (Summary Table 1.8 & Lacey L),Verified_Visual_PDF,User + Agent (rendered pp. 28-29),Row 28 p. 29 (report typo prints unit 'masl' instead of 'm'); -0.59 m below bed level (Row 29); Abutment Scour Level = 319.10 masl (Row 30)
-Local Scour Depth - CSU (Ys),6.67,m,25,Hydrological Study Report (OCR),Pending_PDF_Check,,California State University formula
-Blench Gravel Scour Depth (Ys),5.03,m,24,Hydrological Study Report (OCR),Pending_PDF_Check,,For gravel d50 > 2 mm
-New Zealand Railways Scour Depth (Ys),26.58,m,25,Hydrological Study Report (OCR),Pending_PDF_Check,,Verify reasonableness/governing selection in PDF
-Bulk Unit Weight of Soil (gamma),18.0,kN/m^3,"47, 56",Geotechnical Report (Design Parameters),Verified_Visual_PDF,User + Agent (rendered p. 56),Also used on p. 47 bearing capacity calculation
-Design Friction Angle (phi),33,deg,"47, 56",Geotechnical Report (Design Parameters),Verified_Visual_PDF,User + Agent (rendered p. 56),Cohesionless deposit design value (c = 0.0 kPa)
-Design Cohesion (c),0.0,kPa,47,Geotechnical Report (Bearing Capacity),Verified_Visual_PDF,User (confirmed),Direct shear lab values 0.0 kPa except BH-2 30 m = 0.4 kPa
-Weighted Mean Particle Size (dm - Geotech),24.31,mm,56,Geotechnical Report (p. 56),Verified_Visual_PDF,User + Agent (rendered p. 56),Note: Hydrological Report uses d50 = 15.00 mm (p. 29)
-Particle Sizes d10 / d75 / d90 (Geotech),0.5 / 37 / 53,mm,56,Geotechnical Report (p. 56),Verified_Visual_PDF,User + Agent (rendered p. 56),Note: Hydrological Report uses d90 = 65.00 mm (p. 29)
-BH-1 Ground Level / End Depth / GWT,326.6 / 25.0 / 2.5,m,59,Geotechnical Report (Borehole Log BH-1),Verified_Visual_PDF,User + Agent (rendered p. 59),Left Abutment; Boulder with sand gravel / sand with gravel; SPT/DCPT N > 50
-BH-2 Ground Level / End Depth / GWT,323.8 / 30.0 / 0.5,m,60,Geotechnical Report (Borehole Log BH-2),Verified_Visual_PDF,User + Agent (rendered p. 60),Pier; Alternating sand (N=13 at 1.5m; N=45 at 7.5m & 16.5m) and boulder with sand gravel (N>50)
-BH-3 Ground Level / End Depth / GWT,332.8 / 25.0 / 9.5,m,61,Geotechnical Report (Borehole Log BH-3),Verified_Visual_PDF,User + Agent (rendered p. 61),Right Abutment; scale top shows 330.0 m vs UTM Z=332.8 m (2.8 m discrepancy); N > 50
-Shear Wave Velocity (Vs) / Cyclic Liquefaction,MISSING,m/s,TBD,Geotechnical Report,MISSING,,Not present in Geotechnical Report
-Direct Shear Friction Angle Range (Lab),32.8 - 35.2,deg,80-97,Geotechnical Report (Direct Shear OCR),Verified_User_Confirmed,User (confirmed),12 tests across BH-1/BH-2/BH-3 (c = 0.0 kPa except BH-2 30m c = 0.4 kPa)
-Concrete Grade (Deck Slab Ref.),M35,grade,106,Deck Slab Design (p. 106),Verified_Visual_PDF,User + Agent (rendered p. 106),fck=35 MPa; fcm=45 MPa; fctm=2.8 MPa; fcd=15.63 MPa
-Concrete Elastic Modulus (Ecm / Eceff),32 / 16,GPa,106,Deck Slab Design (p. 106),Verified_Visual_PDF,User + Agent (rendered p. 106),Pier design p. 356 uses Ecm = 32.30825 GPa (32308250 kN/m^2)
-Concrete Strains (ec2 / ecu2),0.002 / 0.0035,strain,106,Deck Slab Design (p. 106),Verified_Visual_PDF,User + Agent (rendered p. 106),Unit weight = 25.0 kN/m^3; Poisson's ratio = 0.15
-Steel Grade / Elastic Modulus (Es),Fe 500 / 200000,grade / MPa,106,Deck Slab Design (p. 106),Verified_Visual_PDF,User + Agent (rendered p. 106),fyd = 434.78 MPa (gamma_m = 1.15); euk = 0.120; eud = 0.108
-Seismic Zone Factor (Z) - Zone V,0.36,dimensionless,"258, 356",Abutment / Pier Design (IRC:114-2018),Verified_Visual_PDF,User + Agent (rendered pp. 258 & 356),Soil Type I; DBE 100 yr; Importance Factor I = 1.20
-Response Reduction Factor (R) - L / T,3.00 / 1.00,dimensionless,"258, 356",Abutment / Pier Design,Verified_Visual_PDF,User + Agent (rendered pp. 258 & 356),Longitudinal R=3.00; Transverse R=1.00
-Pier Sa/g (Full Scour L / T),0.875 / 0.750,g,356,Pier Design (ESAM),Verified_Visual_PDF,User + Agent (rendered p. 356),No scour: Sa/g = 1.07 / 0.94
-Pier Ah (Full Scour L / T),0.0630 / 0.1620,g,356,Pier Design,Verified_Visual_PDF,User + Agent (rendered p. 356),No scour: Ah = 0.08 / 0.20; Av = 0.042 (full scour) / 0.05 (no scour)
-Pier Fundamental Time Period (T L / T),1.143 / 1.333,s,356,Pier Design,Verified_Visual_PDF,User + Agent (rendered p. 356),Keqv = 47328 / 42213 kN/m
-Pier Height (h L / T),14.320 / 16.146,m,356,Pier Design,Verified_Visual_PDF,User + Agent (rendered p. 356),I_pier = 2.26289 m^4
-Pier Pile Summary (L / e+zf / d / N),20.00 / 15.42 / 1.20 / 16,m / m / m / count,356,Pier Design,Verified_Visual_PDF,User + Agent (rendered p. 356),Verify detailed pile layout & reinforcement in 04_foundation_piles.md
-Left Abutment Seismic Ah / Av (L),0.1354 / 0.0903,g,258,Left Abutment Design,Verified_Visual_PDF,User + Agent (rendered p. 258),Transverse Ah=0.5400; Sa/g = 1.9/2.5; T = 0.532/0.085 s; soil dyn Ah=0.18 Av=0.12
-Bridge Span Configuration,32.5 + 108 + 52.7 (200.0 total),m,397,Pier Pile & Cap Design (p. 397),Verified_Visual_PDF,User + Agent (rendered p. 397),Total bridge length = 200.0 m (matches Hydrological Report p. 29)
-Pier Stem Base Dimensions,2.800 x 2.800,m,"397, 407",Pier Pile & Cap Design,Verified_Visual_PDF,User + Agent (rendered pp. 397 & 407),CG at 1.400 m from each face
-Pile Cap Dimensions (Lx x Lz x D),12.30 x 12.30 x 1.80,m,"397, 406",Pier Pile & Cap Design,Verified_Visual_PDF,User + Agent (rendered pp. 397 & 406),Projection outside pile edge = 0.15 m
-Pile Group Layout & Spacing,4 x 4 (16 piles) @ 3.6 m c/c,m,397,Pier Pile & Cap Design,Verified_Visual_PDF,User + Agent (rendered p. 397),Spacing = 3D; nominal coords ±1.800 / ±5.400 m (p. 407 Col 4 has display typo X=4.000)
-Pile Diameter (D),1.20,m,"397, 406",Pier Pile & Cap Design,Verified_Visual_PDF,User + Agent (rendered pp. 397 & 406),Moment of Inertia I = 0.101788 m^4; E = 32308.25 MN/m^2
-Pile Length (cap top / below cap bottom),21.8 / 20.00,m,397,Pier Pile & Cap Design,Verified_Visual_PDF,User + Agent (rendered p. 397),Skin friction length = 12.62 m; non-friction = 7.38 m; scour used in spreadsheet = 9.18 m
-Pile Concrete / Steel / Cover,M35 / Fe 500 / 75 mm,MPa / MPa / mm,"397, 406",Pier Pile & Cap Design,Verified_Visual_PDF,User + Agent (rendered pp. 397 & 406),Pile cap cover = 75 mm
-Pile Longitudinal Reinforcement,40 nos. 25 mm (20 bundles of 2),count / mm,406,Pier Pile & Cap Design,Verified_Visual_PDF,User + Agent (rendered p. 406),Steel ratio rho = 1.7361%; 1 layer
-Pile Spiral Stirrups (general / confinement),16 mm @ 150 / 16 mm @ 120,mm,407,Pier Pile & Cap Design,Verified_Visual_PDF,User + Agent (rendered p. 407),Special confinement zone = 3600 mm from cap bottom
-Pile Seismic Design Forces (Pu / Mu / SFu),2442.66 / 1131.89 / 174.63,kN / kN-m / kN,406,Pier Pile & Cap Design (Factored),Verified_Visual_PDF,User + Agent (rendered p. 406),Min Pu seismic = 749.43 kN; N-M capacity = 4033.46 kN-m (max) / 3684.56 kN-m (min)
-Pile Non-Seismic Design Forces (Pu / Mu / SFu),2125.48 / 278.72 / 43.00,kN / kN-m / kN,406,Pier Pile & Cap Design (Factored),Verified_Visual_PDF,User + Agent (rendered p. 406),Min Pu non-seismic = 1749.22 kN
+100-Yr Return Period Flood Discharge (Q),8912,m^3/s,"19, 23, 28",Sliced_MD,Pending_Final_Signoff,Team,Gumbel method after catchment area ratio (Table 11 p. 19; Table 1.8 p. 28)
+Design Discharge (Qd),10783,m^3/s,"19, 23, 29",Sliced_MD,Pending_Final_Signoff,Team,+10% sediment +10% climate change per DoR 2022
+Discharge for Scour Calculation (Qs),10497,m^3/s,"23, 29",Sliced_MD,Pending_Final_Signoff,Team,+17.79% for catchment 10000-40000 km^2 per DoR 2022
+Specific Discharge (q),60.33,m^3/s/m,24,Sliced_MD,Pending_Final_Signoff,Team,OCR unit printed mésim (Qs / T = 10497 / 174)
+High Flood Level without Bridge (HFL_wob),332.62,m,"24, 28, 29",Sliced_MD,Pending_Final_Signoff,Team,Datum elevation
+High Flood Level with Bridge (HFL_wb),332.73,m,"24, 29, 302, 325",Sliced_MD,Pending_Final_Signoff,Team,Afflux reported as 0.10 m on p. 22 (0.11 m rounding diff)
+Lowest Riverbed Level (LBL),318.51,m,"24, 29",Sliced_MD,Pending_Final_Signoff,Team,Datum elevation (p. 325 OCR garbled with AGL 337.53 m)
+Mean Riverbed Level (MBL),318.55,m,24,Sliced_MD,Pending_Final_Signoff,Team,Datum elevation
+Depth of Flow (without / with bridge),14.11 / 14.22,m,"24, 29",Sliced_MD,Pending_Final_Signoff,Team,Unscoured / contracted flow depth
+Design Flow Velocity without Bridge (v1),5.95,m/s,"24, 25, 29",Sliced_MD,Pending_Final_Signoff,Team,OCR unit printed mis
+Design Flow Velocity with Bridge (v2),6.17,m/s,"24, 29",Sliced_MD,Pending_Final_Signoff,Team,OCR unit printed mis
+Bed Material Size (d50 / d90 - Hydrological),15.00 / 65.00,mm,"24, 29",Sliced_MD,Pending_Final_Signoff,Team,Geotech Report p. 56 uses dm=24.31 mm / d90=53 mm (R-08)
+Lacey's Silt Factor (f / Ksf),6.82,dimensionless,"24, 29",Sliced_MD,Pending_Final_Signoff,Team,Report typo prints masl on p. 29 (R-03); 1.76 * sqrt(15) = 6.816
+Lacey's Mean Scour Depth below HFL (d_sm / Yms),10.65,m,24,Sliced_MD,Pending_Final_Signoff,Team,Formula check ~10.87 m vs printed 10.65 m (R-06)
+Max Scour Depth - Pier from HFL (d_max),21.29,m,"28, 29",Sliced_MD,Pending_Final_Signoff,Team,OCR misread as 21.20 (R-02); 7.18 m below bed level; SL 311.33 masl (R-05)
+Max Scour Depth - Abutment from HFL (d_max),13.52,m,"28, 29",Sliced_MD,Pending_Final_Signoff,Team,Report typo prints masl (R-03); -0.59 m below bed level; SL 319.10 masl
+Pier Scour Depth Used in Pile Design Sheet,9.18,m,"29, 389, 397, 405",Human_Confirmed,Team_Explained,Team,7.18 m hydrological scour below bed (p. 29) + 2.0 m assumed factor-of-safety margin = 9.18 m (R-05)
+Linear Waterway (Calc / Design Flood / Adopted),236.01 / 174.00 / 200.00,m,"19, 24, 29",Sliced_MD,Pending_Final_Signoff,Team,Adopted bridge length = 200.00 m
+Freeboard (Minimum),2,m,29,Sliced_MD,Pending_Final_Signoff,Team,NBS 2067 (Table 14 p. 22)
+BH-1 Left Abutment Layer 1 (0.0-11.0 m),Boulder with sand gravel (N > 50),m / blows,59,Sliced_MD,Pending_Final_Signoff,Team,DCPT refusal; Z=326.6 m; GWT=2.5 m depth
+BH-1 Left Abutment Layer 2 (11.0-12.5 m),Sand with gravel (N > 50),m / blows,59,Sliced_MD,Pending_Final_Signoff,Team,SPT refusal at 12 m
+BH-1 Left Abutment Layer 3 (12.5-25.0 m),Boulder with sand gravel (N > 50),m / blows,59,Sliced_MD,Pending_Final_Signoff,Team,DCPT refusal; End of BH-1 at 25.0 m
+BH-2 Pier Layer 1 (0.0-3.5 m),Sand (N = 13 at 1.5 m; >50 at 3.0 m),m / blows,60,Sliced_MD,Pending_Final_Signoff,Team,SPT; Z=323.8 m; GWT=0.5 m depth
+BH-2 Pier Layer 2 (3.5-6.5 m),Boulder with sand gravel (N > 50),m / blows,60,Sliced_MD,Pending_Final_Signoff,Team,DCPT refusal
+BH-2 Pier Layer 3 (6.5-8.0 m),Sand (N = 45 at 7.5 m),m / blows,60,Sliced_MD,Pending_Final_Signoff,Team,SPT
+BH-2 Pier Layer 4 (8.0-15.5 m),Boulder with sand gravel (N > 50),m / blows,60,Sliced_MD,Pending_Final_Signoff,Team,DCPT refusal
+BH-2 Pier Layer 5 (15.5-20.0 m),Sand (N = 45 at 16.5 m; >50 at 18-19.5 m),m / blows,60,Sliced_MD,Pending_Final_Signoff,Team,SPT/DCPT
+BH-2 Pier Layer 6 (20.0-30.0 m),Boulder with sand gravel (N > 50),m / blows,60,Sliced_MD,Pending_Final_Signoff,Team,DCPT/SPT refusal; End of BH-2 at 30.0 m
+BH-3 Right Abutment Layer 1 (0.0-3.5 m),Sand with gravel (N > 50),m / blows,61,Sliced_MD,Pending_Final_Signoff,Team,UTM Z=332.8 m vs scale 330.0 m (R-10); GWT=9.5 m depth
+BH-3 Right Abutment Layer 2 (3.5-5.0 m),Sand with gravel boulder (N > 50),m / blows,61,Sliced_MD,Pending_Final_Signoff,Team,DCPT refusal
+BH-3 Right Abutment Layer 3 (5.0-8.0 m),Sand (N > 50),m / blows,61,Sliced_MD,Pending_Final_Signoff,Team,SPT refusal
+BH-3 Right Abutment Layer 4 (8.0-9.5 m),Sand with gravel boulder (N > 50),m / blows,61,Sliced_MD,Pending_Final_Signoff,Team,DCPT refusal
+BH-3 Right Abutment Layer 5 (9.5-15.5 m),Sand (N > 50),m / blows,61,Sliced_MD,Pending_Final_Signoff,Team,SPT refusal
+BH-3 Right Abutment Layer 6 (15.5-20.0 m),Sand with gravel boulder (N > 50),m / blows,61,Sliced_MD,Pending_Final_Signoff,Team,DCPT refusal
+BH-3 Right Abutment Layer 7 (20.0-25.0 m),Sand (N > 50),m / blows,61,Sliced_MD,Pending_Final_Signoff,Team,SPT refusal; End of BH-3 at 25.0 m
+Bulk Unit Weight of Soil (gamma),18.0 (tested) / 20.0 (assumed),kN/m^3,"47, 56, 389, 397, 405",Human_Confirmed,Team_Explained,Team,Geotech design/tested value = 18.0 kN/m^3; pier pile spreadsheet ASSUMES 20.0 kN/m^3 (R-09)
+Design Friction Angle (phi),33,deg,"47, 56",Sliced_MD,Pending_Final_Signoff,Team,Direct shear lab range 32.8-35.2 deg (pp. 80-97)
+Design Cohesion (c),0.0,kPa,47,Sliced_MD,Pending_Final_Signoff,Team,Cohesionless (lab BH-2 30m shows 0.4 kPa)
+Weighted Mean Particle Size (dm - Geotech),24.31,mm,56,Sliced_MD,Pending_Final_Signoff,Team,d10=0.5 / d75=37 / d90=53 mm (R-08)
+Liquefaction Findings (Site Conclusion),Non-liquefiable (N1_60 >= 30 for clean granular soils),status,39,PDF_Manual_Check,Verified_By_Team,Team,Per PDF p. 39 criterion: clean granular soils with N1_60 >= 30 classified as non-liquefiable
+Shear-Wave Velocity (Vs) & Cyclic Lab Tests,STANDARD_TBD (use standard empirical correlations),m/s,TBD,Human_Decision,Team_Approved_Standard,Team,Not in report; nothing left to hunt down — use standard SPT-based correlations during modeling (no numeric value invented yet)
+Concrete Grade (Pier / Pile Cap / Piles / Deck),M35 (fck = 35),MPa,"106, 389, 397, 400",Sliced_MD,Pending_Final_Signoff,Team,Ecm=32 GPa (p. 106) vs 32.30825 GPa (pp. 356 & 397; R-12)
+Steel Grade (Reinforcement),Fe 500 (fy = 500),MPa,"106, 389, 397, 400",Sliced_MD,Pending_Final_Signoff,Team,Es=200000 MPa; fyd=434.78 MPa (gamma_m=1.15)
+Seismic Zone & Zone Factor (Z),Zone V (Z = 0.36),dimensionless,"258, 356",Sliced_MD,Pending_Final_Signoff,Team,IRC:114-2018 / DBE 100 yr
+Importance Factor (I),1.20,dimensionless,"258, 356",Sliced_MD,Pending_Final_Signoff,Team,Normal bridge
+Response Reduction Factor (R - L / T),3.00 / 1.00,dimensionless,"258, 356",Sliced_MD,Pending_Final_Signoff,Team,Longitudinal / Transverse
+Seismic Soil Type,Type I,class,"258, 356",Sliced_MD,Pending_Final_Signoff,Team,Rocky or hard soil (IRC classification)
+Damping Ratio (zeta),5,%,N/A (Human Override),Human_Decision,Human_Modified,Team,HUMAN-MODIFIED: Team selected 5% standard damping coeff instead of 15% (explicitly overridden by human researchers; document in thesis methodology)
+Pier Sa/g (Full Scour L / T vs No Scour L / T),0.875 / 0.750 vs 1.07 / 0.94,g,356,Sliced_MD,Pending_Final_Signoff,Team,ESAM; T = 1.143 s (L) / 1.333 s (T)
+Pier Ah (Full Scour L / T vs No Scour L / T),0.0630 / 0.1620 vs 0.08 / 0.20,g,356,Sliced_MD,Pending_Final_Signoff,Team,Av = 0.042 (full scour) / 0.05 (no scour)
+Bridge Span Configuration,32.5 + 108 + 52.7 (200.0 total),m,397,Sliced_MD,Pending_Final_Signoff,Team,Total bridge length = 200.0 m
+Pier Height (h - L / T),14.320 / 16.146,m,356,Sliced_MD,Pending_Final_Signoff,Team,I_pier = 2.26289 m^4; Keqv = 47328 / 42213 kN/m
+Pier Stem Base Cross-Section,2.800 x 2.800,m,"397, 407",Sliced_MD,Pending_Final_Signoff,Team,CG at 1.400 m from each face
+Pile Cap Dimensions (Lx x B x H),12.30 x 12.30 x 1.80,m,"397, 406",Sliced_MD,Pending_Final_Signoff,Team,Edge projection outside pile = 0.15 m
+Pile Diameter (D),1.20,m,"356, 397, 406",Sliced_MD,Pending_Final_Signoff,Team,I_pile = 0.101788 m^4
+Pile Length (cap top / below cap bottom),21.8 / 20.00,m,"356, 397",Sliced_MD,Pending_Final_Signoff,Team,Skin friction = 12.62 m; non-friction = 7.38 m
+Number of Piles & Spacing,16 (4 x 4 grid) @ 3.6 m c/c,count / m,"356, 397, 407",Sliced_MD,Pending_Final_Signoff,Team,3D spacing; nominal coords ±1.8 / ±5.4 m (typo p. 407 R-13)
+Pile Longitudinal Reinforcement,40 nos. 25 mm (20 bundles of 2),count / mm,406,Sliced_MD,Pending_Final_Signoff,Team,Steel ratio rho = 1.7361%; clear cover = 75 mm
+Pile Transverse Reinforcement (Spiral),16 mm @ 150 c/c (120 c/c in top 3.6 m),mm,407,Sliced_MD,Pending_Final_Signoff,Team,Special confinement length = 3600 mm from cap bottom
+Deck Dead Load (G) - Seismic Wt (L / T & V),8979.17 / 10076.4,kN,"356, 357, 364",Sliced_MD,Pending_Final_Signoff,Team,p. 364 splits into G_R=4489.6 + G_L=5586.8 = 10076.4 kN
+SIDL-F (Fixed) - Seismic Wt (L / T & V),1398.88 / 1886.45,kN,"356, 357, 364",Sliced_MD,Pending_Final_Signoff,Team,p. 364 splits into 699.4 + 1187.0 = 1886.4 kN
+SIDL-V (Variable) - Seismic Wt (L / T & V),651.23 / 982.89,kN,"356, 357, 364",Sliced_MD,Pending_Final_Signoff,Team,p. 364 unfactored 390.7 + 788.7 = 1179.4 kN (FOS 1.2)
+Pier Cap Weight (Rect + Trap),2234.38 + 1335.94,kN,"357, 364",Sliced_MD,Pending_Final_Signoff,Team,Total cap weight = 3570.32 kN
+Pier Stem Weight (Seismic / Total Shaft),871.29 / 1742.6,kN,"357, 364",Sliced_MD,Pending_Final_Signoff,Team,Buoyancy load at pier base = -112.9 kN (p. 364)
+Tributary DL + Appropriate LL at Pier Top (L / T),15470.9 / 18761.6,kN,356,Sliced_MD,Pending_Final_Signoff,Team,Used for fundamental time period T = 2.0*sqrt(D/1000F)
+Seismic Base Shear & Moment (Long. Summary),974.13 / 14160.3,kN / kN-m,357,Sliced_MD,Pending_Final_Signoff,Team,Lever arm z_L = 14.536 m (Pmax(LL) S case)
+Braking Force at Pier Base,241.2,kN,364,Sliced_MD,Pending_Final_Signoff,Team,SLS horizontal longitudinal load (M_L = 3454.0 kN-m)
+Pile Factored Seismic Forces (Pu / Mu / SFu),2442.66 / 1131.89 / 174.63,kN / kN-m / kN,406,Sliced_MD,Pending_Final_Signoff,Team,Min Pu seismic = 749.43 kN; N-M cap = 4033.46 kN-m
+Pile Factored Non-Seismic Forces (Pu / Mu / SFu),2125.48 / 278.72 / 43.00,kN / kN-m / kN,406,Sliced_MD,Pending_Final_Signoff,Team,Min Pu non-seismic = 1749.22 kN
+Governing SLS Load Combinations,1.0(G+SIDL-F)+1.2SIDL-V+Q (Rare/Freq); +1.0Q (Quasi),formula,364,Sliced_MD,Pending_Final_Signoff,Team,SLS only; ULS transverse/worst-case combinations could not be located/confirmed yet
+ULS Max Axial Load - Basic Comb. P_max(LL),30608.7,kN,TBD (Human_Provided),Human_Provided_Uncertain,Needs_Check_If_Error,Team,Team not fully certain on ULS side-to-side/worst-case; backtrack here if modeling errors arise (R-16)
