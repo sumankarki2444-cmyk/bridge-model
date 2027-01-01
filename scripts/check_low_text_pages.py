@@ -20,3 +20,4 @@ print("-" * 48)
 for pnum, words, images in low_text_pages:
     kind = "Scanned / Drawing" if images > 0 else "Mostly Blank / Divider"
     print(f"{pnum:>6} | {words:>6} | {images:>6} | {kind}")
+# this is done by sudarsan karki on 2027-01-01
