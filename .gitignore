@@ -1,1 +1,8 @@
 original/sunkoshi_design_report.pdf
+
+# Added for Sunkoshi Research workflow
+.DS_Store
+sunkoshi-env/
+__pycache__/
+*.pyc
+original/*.pdf
